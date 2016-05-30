@@ -1,7 +1,7 @@
 ### Home
 
-# Kill Rank Script
+Kill Rank Script
 
-# Stats Script
+Stats Script
 
-# KillStreaks Item Script
+KillStreaks Item Script
